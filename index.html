@@ -35,12 +35,12 @@ header b{font-size:22px;font-weight:800;letter-spacing:-.02em}
 header a{font-weight:700;padding:10px 0}
 .hero{padding-top:88px;padding-bottom:clamp(40px,5vw,64px)}
 .hero img{width:min(100%,540px);margin:auto}
-.soon{justify-self:start;padding:12px 20px;border-radius:16px;background:var(--yellow);color:var(--ink);font-weight:800}
+.soon{justify-self:start;text-decoration:none;padding:12px 20px;border-radius:16px;background:var(--yellow);color:var(--ink);font-weight:800}
 :focus-visible{outline:3px solid #fff;outline-offset:3px}
 .orange :focus-visible,.teal :focus-visible{outline-color:var(--ink)}
 .shot{width:100%;border-radius:28px}
 .pair{display:grid;gap:20px}
-.pair .pal{width:min(78%,360px);margin:auto}
+.pal{width:min(78%,360px);margin:auto}
 ol,ul{margin:0;padding:0;list-style:none}
 .facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(24px,4vw,56px)}
 .facts li{display:grid;gap:6px;align-content:start}
@@ -51,7 +51,8 @@ ol,ul{margin:0;padding:0;list-style:none}
 .road li{display:grid;gap:8px;align-content:start;justify-items:start;margin-top:-20px}
 .road b{padding:5px 14px;border-radius:12px;background:#fff;color:var(--ink);font-size:15px;font-weight:800}
 .road li:first-child b{background:var(--yellow)}
-nav{display:flex;gap:24px}
+a.soon{border:2px solid var(--ink)}a.soon:hover{background:#ffdf7d}
+nav{display:flex;gap:clamp(14px,3vw,24px)}
 footer{background:var(--ink);color:#fff;padding:0 max(5vw,20px) 40px}
 footer div{max-width:1120px;margin:auto;padding-top:24px;border-top:1px solid #ffffff40;display:flex;flex-wrap:wrap;gap:4px 28px;font-size:15px}
 footer a{padding:10px 0}
@@ -64,12 +65,12 @@ footer a{padding:10px 0}
  .hero .in{gap:14px}
  .facts{grid-template-columns:minmax(0,1fr)}
 }
-@media(max-width:480px){.feats{grid-template-columns:minmax(0,1fr);gap:24px}}
+@media(max-width:480px){.opt{display:none}.feats{grid-template-columns:minmax(0,1fr);gap:24px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
-<header><div><b>DoABit</b><nav><a href="#features">Features</a><a href="#next">What's coming</a></nav></div></header>
+<header><div><b>DoABit</b><nav><a href="#features">Features</a><a href="#faq" class="opt">Questions</a><a href="#feedback">Feedback</a></nav></div></header>
 
 <main>
 <section class="band blue hero"><div class="in">
@@ -104,7 +105,6 @@ footer a{padding:10px 0}
   <div class="txt">
     <h2>Empty your head. Sort it later.</h2>
     <p class="lead">Type it or say it, then tap "Sort my stuff" to turn the mess into tasks in simple groups.</p>
-    <img src="/img/cheerful.webp" style="width:min(70%,300px)" loading="lazy" alt="">
   </div>
 </div></section>
 
@@ -133,17 +133,30 @@ footer a{padding:10px 0}
   <p>Plans can change. New releases will be listed here.</p>
 </div></section>
 
-<section class="band orange"><div class="wide">
-  <h2>Good to know</h2>
+<section class="band orange" id="faq"><div class="wide">
+  <h2>Questions people ask</h2>
   <ul class="facts">
-    <li><h3>Your tasks stay on your phone</h3><p>There's no account and no sign-in. The AI runs on your phone, so your tasks aren't sent anywhere for it.</p></li>
-    <li><h3>It's free</h3><p>There's a small banner ad and no subscription.</p></li>
-    <li><h3>What you need</h3><p>You need an Android phone. The AI features need a one-time download of about 2.6 GB, so use Wi-Fi.</p></li>
+    <li><h3>Is it really free?</h3><p>Yes. There's a small banner ad and no subscription.</p></li>
+    <li><h3>Is my data private?</h3><p>Your tasks and notes stay on your phone. There's no account and no sign-in. The ad banner sends some data to Google, and the <a href="/privacy/">privacy policy</a> explains what.</p></li>
+    <li><h3>Will it work on my phone?</h3><p>It needs Android 7 or newer. An iPhone version isn't available.</p></li>
+    <li><h3>Do I need the AI download?</h3><p>No. You can use DoABit without it. The AI features need a one-time download of about 2.6 GB, so use Wi-Fi.</p></li>
+    <li><h3>Does it work without internet?</h3><p>Yes. You only need internet for the AI download and the ads. Voice typing may also need it on some phones.</p></li>
+    <li><h3>When can I get it?</h3><p>It's in a small closed test first. After that, it comes to Google Play.</p></li>
   </ul>
+</div></section>
+
+<section class="band teal" id="feedback"><div class="in">
+  <div class="txt">
+    <h2>Tell me what you think</h2>
+    <p class="lead">It's anonymous. You don't need to sign in, and the form doesn't ask for your name or email.</p>
+    <a class="soon" href="https://docs.google.com/forms/d/e/1FAIpQLScZyv-sl5CWAR54WjZNu5EiRdbomamyIFp9dd4fX5dWQzDpgw/viewform" target="_blank" rel="noopener noreferrer">Give anonymous feedback</a>
+    <p>This opens a short Google Form with one question.</p>
+  </div>
+  <img src="/img/cheerful.webp" class="pal" loading="lazy" alt="">
 </div></section>
 </main>
 
-<footer><div><a href="/privacy/">Privacy policy</a><a href="mailto:doabitapp@gmail.com">doabitapp@gmail.com</a></div></footer>
+<footer><div><a href="/privacy/">Privacy policy</a><a href="#feedback">Feedback</a><a href="mailto:doabitapp@gmail.com">Email</a></div></footer>
 
 </body>
 </html>

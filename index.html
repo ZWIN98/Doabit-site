@@ -53,6 +53,14 @@ ol,ul{margin:0;padding:0;list-style:none}
 .road li:first-child b{background:var(--yellow)}
 a.soon{border:2px solid var(--ink)}a.soon:hover{background:#ffdf7d}
 .white{background:#fff}.white .feats h3{color:#1f5fb3}.fine{max-width:46em}
+.ask{display:grid;gap:14px;padding:clamp(22px,3vw,34px);border-radius:28px;background:#1c1b20;color:#e8e4ea;text-align:center;font-size:16px}
+.ask small{justify-self:center;padding:5px 14px;border-radius:12px;background:#24474f;color:#c9edf6;font-size:14px}
+.ask strong{font-size:24px;line-height:1.2;font-weight:700;color:#fff}
+.ask div{display:flex;flex-wrap:wrap;gap:10px;justify-content:center}
+.ask i,.ask em{font-style:normal;font-weight:600}
+.ask i{padding:11px 16px;border:1px solid #6d6a73;border-radius:14px}
+.ask b{padding:14px;border-radius:24px;background:#8cd2e5;color:#0d2b33}
+.ask em{color:#8cd2e5}
 .sun{background:var(--yellow)}
 .big{font-size:clamp(26px,3.6vw,40px);line-height:1.2;font-weight:700;letter-spacing:-.015em;max-width:24em}
 .cols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px clamp(28px,5vw,72px);font-size:20px;line-height:1.55}
@@ -126,6 +134,23 @@ footer a{padding:10px 0}
   </div>
 </div></section>
 
+<section class="band white" id="proof"><div class="in">
+  <div class="txt">
+    <h2>Really done? Keep the proof.</h2>
+    <p class="lead">For the tasks that matter, DoABit asks for proof before it closes them.</p>
+    <p>Attach a photo, screenshot, receipt, PDF or short note. It's handy for bills, forms and bookings, and you can open it again later from your history.</p>
+    <p>Not finished yet? Tap "Not yet" and pick a tiny first step or a new time. You can also close a task without proof. The proof is saved on your phone, like everything else.</p>
+  </div>
+  <div class="ask" role="img" aria-label="DoABit asking: Add proof for this task? with options to take a photo, pick a photo or pick a PDF">
+    <small>Pay the electricity bill</small>
+    <strong>Add proof for this task?</strong>
+    <span>Save a receipt, screenshot, photo, PDF, or note before closing. No rush if you're not done yet.</span>
+    <div><i>Take photo</i><i>Pick photo</i><i>Pick PDF</i></div>
+    <b>Save proof &amp; mark done</b>
+    <em>Not yet</em>
+  </div>
+</div></section>
+
 <section class="band ink" id="features"><div class="wide">
   <h2>What DoABit does</h2>
   <ul class="feats">
@@ -136,7 +161,7 @@ footer a{padding:10px 0}
     <li><h3>Routines and repeats</h3><p>Set up the things you do every day or every week once.</p></li>
     <li><h3>Reminders that help you leave</h3><p>Get a nudge when a task is due and when it's time to get ready.</p></li>
     <li><h3>Calendar and groups</h3><p>See your day next to your tasks, sorted into groups like Work and Home.</p></li>
-    <li><h3>Done today</h3><p>Look back at everything you finished.</p></li>
+    <li><h3>Proof and history</h3><p>Keep proof for important tasks, and look back at everything you finished.</p></li>
   </ul>
 </div></section>
 

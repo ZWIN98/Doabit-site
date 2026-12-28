@@ -64,6 +64,8 @@ a.soon{border:2px solid var(--ink)}a.soon:hover{background:#ffdf7d}
 .how{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px clamp(24px,4vw,56px);counter-reset:n}
 .how li{display:grid;gap:8px;align-content:start;justify-items:start;counter-increment:n}
 .how li::before{content:counter(n);width:44px;height:44px;border-radius:14px;background:var(--yellow);color:var(--ink);display:grid;place-items:center;font-size:20px;font-weight:800}
+.step{justify-self:start;padding:5px 14px;border-radius:12px;background:#fff;color:var(--ink);font-size:15px;font-weight:800}
+.sub{font-size:26px;margin-top:12px}
 .sun{background:var(--yellow)}
 .big{font-size:clamp(26px,3.6vw,40px);line-height:1.2;font-weight:700;letter-spacing:-.015em;max-width:24em}
 .cols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px clamp(28px,5vw,72px);font-size:20px;line-height:1.55}
@@ -112,30 +114,35 @@ footer a{padding:10px 0}
   <p class="fine">DoABit never asks for your location. It's free because of one small Google ad banner, and that banner never gets your tasks or notes. The <a href="/privacy/">privacy policy</a> explains what Google's ads collect.</p>
 </div></section>
 
-<section class="band orange"><div class="in">
-  <div class="pair"><img class="shot" src="/img/now.webp" width="960" height="258" alt="DoABit's What now button, with shortcuts for routines, a 15 minute timer, done today and rough day"><img class="pal" src="/img/working.webp" width="880" height="880" loading="lazy" alt=""></div>
+<section class="band teal" id="how"><div class="in">
   <div class="txt">
-    <h2>Not sure where to start?</h2>
-    <p class="lead">Tap "What now?" and DoABit picks one task for you.</p>
-    <p>Having a rough day? There's a button for that too.</p>
+    <b class="step">Step 1</b>
+    <h2>Get it out of your head</h2>
+    <p class="lead">Type or say whatever is on your mind. You don't need to tidy it or put it in order first.</p>
+    <p>Voice input runs on your phone too. When you're ready, tap "Sort my stuff" to turn the mess into tasks in simple groups.</p>
   </div>
+  <div class="pair"><img class="shot" src="/img/add.webp" width="960" height="364" loading="lazy" alt="A box to type or speak a new task, and a Sort my stuff button"><img class="shot" src="/img/groups.webp" width="960" height="678" loading="lazy" alt="Tasks grouped under Work, Home and Personal"></div>
 </div></section>
 
 <section class="band blue"><div class="in">
   <div class="txt">
-    <h2>One scary task becomes a short list</h2>
-    <p class="lead">Each step is small enough to just do.</p>
-    <p>"Enroll for the course" turns into "Open the website", then "Find the enrollment page". Tick one, and move to the next.</p>
+    <b class="step">Step 2</b>
+    <h2>Turn it into small steps</h2>
+    <p class="lead">The AI on your phone splits a big task into steps small enough to just do.</p>
+    <p>"Enroll for the course" turns into "Open the website", then "Find the enrollment page". The AI is an optional download, and DoABit works without it too.</p>
   </div>
   <img class="shot" src="/img/steps.webp" width="960" height="1074" loading="lazy" alt="A task about enrolling for a course, split into five small steps with checkboxes">
 </div></section>
 
-<section class="band teal"><div class="in">
-  <div class="pair"><img class="shot" src="/img/groups.webp" width="960" height="678" loading="lazy" alt="Tasks grouped under Work, Home and Personal"><img class="shot" src="/img/add.webp" width="960" height="364" loading="lazy" alt="A box to type or speak a new task, and a Sort my stuff button"></div>
+<section class="band orange"><div class="in">
   <div class="txt">
-    <h2>Empty your head. Sort it later.</h2>
-    <p class="lead">Type it or say it, then tap "Sort my stuff" to turn the mess into tasks in simple groups.</p>
+    <b class="step">Step 3</b>
+    <h2>Do the next one</h2>
+    <p class="lead">DoABit puts one task in front of you, so a long list is easier to start.</p>
+    <p>Mark it done, or skip it and undo if you change your mind. Routines and reminders bring things back, and leave-by nudges help you get out on time.</p>
+    <p>Not sure where to start? Tap "What now?" and DoABit picks one task for you. There's a button for rough days too.</p>
   </div>
+  <div class="pair"><img class="shot" src="/img/now.webp" width="960" height="258" loading="lazy" alt="DoABit's What now button, with shortcuts for routines, a 15 minute timer, done today and rough day"><img class="pal" src="/img/working.webp" width="880" height="880" loading="lazy" alt=""></div>
 </div></section>
 
 <section class="band white" id="proof"><div class="in">
@@ -193,15 +200,23 @@ footer a{padding:10px 0}
 
 <section class="band ink" id="tester"><div class="wide">
   <div class="txt">
-    <h2>Become a tester</h2>
-    <p class="lead">Try DoABit before everyone else. Google needs at least 12 testers for 14 days before I can launch it, so you'd really be helping.</p>
+    <h2>Try DoABit with us</h2>
+    <p class="lead">Install it from Google Play, use it for 14 days and tell me what gets in the way. Google needs at least 12 testers for 14 days before I can launch it.</p>
   </div>
   <ol class="how">
-    <li><h3>Join the group</h3><p>Use the same Gmail account you use for Google Play on your Android phone. Sign in, then tap "Join group".</p><a class="soon" href="https://groups.google.com/g/doabit" target="_blank" rel="noopener noreferrer">Join the tester group</a></li>
-    <li><h3>Install DoABit</h3><p>Open the <a href="https://play.google.com/apps/testing/com.doabit.app" target="_blank" rel="noopener noreferrer">install page</a> and tap to become a tester. It only works once Google approves the test, so if it doesn't open yet, try again in a few days.</p></li>
-    <li><h3>Keep it for 14 days</h3><p>Use it whenever it helps, and please don't leave the test or uninstall it before then.</p></li>
+    <li><h3>Join the group</h3><p>Use the Gmail account on your Android phone. Sign in, then tap "Join group". Testers must be 18 or older.</p><a class="soon" href="https://groups.google.com/g/doabit" target="_blank" rel="noopener noreferrer">Join the tester group</a></li>
+    <li><h3>Accept the invite</h3><p>Open the <a href="https://play.google.com/apps/testing/com.doabit.app" target="_blank" rel="noopener noreferrer">invite link</a>, accept, then download DoABit from Google Play. The app can take up to an hour to appear.</p><p>The link only works once Google approves the test. If it doesn't open yet, try again in a few days.</p></li>
+    <li><h3>Stay in for 14 days</h3><p>Keep DoABit installed and stay in the test. Use it on ordinary days, at least a few times a week.</p></li>
   </ol>
-  <p class="fine">I can see the email address you join with, and I only use it for this test. Other testers can't see the member list, but a message you post in the group goes to everyone in it. You can leave at any time.</p>
+  <h3 class="sub">Four things to try in your first week</h3>
+  <ul class="feats">
+    <li><h3>Dump what's on your mind</h3><p>Do it once by typing and once by voice, then sort it into tasks. Did it get anything wrong?</p></li>
+    <li><h3>Work one task at a time</h3><p>Mark one task done. Skip another, then tap Undo. Does seeing one task help?</p></li>
+    <li><h3>Set a reminder and a routine</h3><p>Pick a time later the same day. Did the reminder arrive on time?</p></li>
+    <li><h3>Let the AI split a task</h3><p>Download the optional AI and give it one big, vague task. Are the steps small and sensible?</p></li>
+  </ul>
+  <p class="fine">Tell me what broke, confused you or helped, as you notice it. <a href="mailto:doabitapp@gmail.com">Email me</a> or use the <a href="#feedback">anonymous form</a>.</p>
+  <p class="fine">I can see the email address you join with, and I only use it for this test. Other testers can't see the member list, but a message you post in the group goes to everyone in it. You can leave at any time. If I sent you DoABit directly before, uninstall that copy first, which clears its tasks.</p>
 </div></section>
 
 <section class="band orange" id="faq"><div class="wide">
@@ -211,7 +226,7 @@ footer a{padding:10px 0}
     <li><h3>Is my data private?</h3><p>Yes. Your tasks and notes stay on your phone, and I don't collect them. There's no account and no sign-in. The ad banner is run by Google, and the <a href="/privacy/">privacy policy</a> explains what it collects.</p></li>
     <li><h3>Will it work on my phone?</h3><p>It needs Android 7 or newer. An iPhone version isn't available.</p></li>
     <li><h3>Do I need the AI download?</h3><p>No. You can use DoABit without it. The AI features need a one-time download of about 2.6 GB, so use Wi-Fi.</p></li>
-    <li><h3>Does it work without internet?</h3><p>Yes. You only need internet for the AI download and the ads. Voice typing may also need it on some phones.</p></li>
+    <li><h3>Does it work without internet?</h3><p>Yes. You only need internet for the AI download and the ads. Voice input runs on your phone and needs Android 12 or newer.</p></li>
     <li><h3>When can I get it?</h3><p>You can <a href="#tester">become a tester</a> now. After the test, it comes to Google Play for everyone.</p></li>
   </ul>
 </div></section>

@@ -52,12 +52,16 @@ ol,ul{margin:0;padding:0;list-style:none}
 .road b{padding:5px 14px;border-radius:12px;background:#fff;color:var(--ink);font-size:15px;font-weight:800}
 .road li:first-child b{background:var(--yellow)}
 a.soon{border:2px solid var(--ink)}a.soon:hover{background:#ffdf7d}
+.sun{background:var(--yellow)}
+.big{font-size:clamp(26px,3.6vw,40px);line-height:1.2;font-weight:700;letter-spacing:-.015em;max-width:24em}
+.cols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px clamp(28px,5vw,72px);font-size:20px;line-height:1.55}
 nav{display:flex;gap:clamp(14px,3vw,24px)}
 footer{background:var(--ink);color:#fff;padding:0 max(5vw,20px) 40px}
 footer div{max-width:1120px;margin:auto;padding-top:24px;border-top:1px solid #ffffff40;display:flex;flex-wrap:wrap;gap:4px 28px;font-size:15px}
 footer a{padding:10px 0}
 @media(max-width:900px){.feats{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:760px){
+ .cols{grid-template-columns:minmax(0,1fr);gap:20px;font-size:19px}
  .road{grid-template-columns:minmax(0,1fr);border-top:0;border-left:4px solid #fff;gap:30px}
  .road li{margin:0 0 0 -4px;padding-left:22px}.road b{margin-left:-22px}
  .in{grid-template-columns:minmax(0,1fr)}
@@ -120,6 +124,17 @@ footer a{padding:10px 0}
     <li><h3>Calendar and groups</h3><p>See your day next to your tasks, sorted into groups like Work and Home.</p></li>
     <li><h3>Done today</h3><p>Look back at everything you finished.</p></li>
   </ul>
+</div></section>
+
+<section class="band sun" id="why"><div class="wide">
+  <h2>Why I made this</h2>
+  <p class="big">Hi, I'm Ashwin. I made DoABit because starting is often the hardest part.</p>
+  <div class="cols">
+    <p>"Sort out the paperwork" can sit on a list for weeks. "Find the folder" is something you can do right now. It's the same job, but one of them feels possible.</p>
+    <p>Most to-do apps show you everything at once, and a long list can make it even harder to begin. I wanted the opposite: one small step on the screen, and nothing else asking for attention.</p>
+    <p>I built it for myself first. It never tells you off for skipping a task or having a rough day. You just come back and pick up the next small bite.</p>
+    <p>I also wanted it to be free and private, so your tasks stay on your phone. I'm still improving it, and your feedback decides what gets better. I hope it helps you too.</p>
+  </div>
 </div></section>
 
 <section class="band blue" id="next"><div class="wide">

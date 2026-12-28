@@ -3,13 +3,111 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>DoABit</title>
-<style>body{font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;max-width:640px;margin:0 auto;padding:48px 18px;line-height:1.6;color:#1d1d1f;text-align:center}h1{font-size:2.4rem;margin-bottom:0}a{color:#2b59c3}</style>
+<title>DoABit: big tasks, tiny bites</title>
+<meta name="description" content="A free Android app that breaks big tasks into tiny steps and shows you one thing at a time.">
+<meta property="og:title" content="DoABit: big tasks, tiny bites">
+<meta property="og:description" content="A free Android app that breaks big tasks into tiny steps.">
+<meta property="og:image" content="https://doabit.in/img/share.jpg">
+<meta property="og:url" content="https://doabit.in/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#3379d1">
+<link rel="icon" href="/img/icon.png">
+<style>
+@font-face{font-family:Jakarta;src:url(/img/jakarta.woff2) format("woff2");font-weight:200 800;font-display:swap}
+:root{color-scheme:light;--blue:#3379d1;--orange:#ffa01e;--teal:#03c1a5;--ink:#2b1230;--yellow:#ffd34d}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:16px}
+body{margin:0;background:var(--blue);color:var(--ink);font:500 17px/1.55 Jakarta,system-ui,sans-serif;overflow-x:clip}
+img{display:block;max-width:100%;height:auto}
+h1,h2,h3,p{margin:0;text-wrap:pretty}
+h1{font-size:clamp(40px,6vw,64px);line-height:1.05;font-weight:800;letter-spacing:-.025em;text-wrap:balance}
+h2{font-size:clamp(32px,4.4vw,48px);line-height:1.08;font-weight:800;letter-spacing:-.02em;text-wrap:balance}
+h3{font-size:20px;line-height:1.3;font-weight:800}
+a{color:inherit}
+.band{padding:clamp(48px,7vw,96px) max(5vw,20px)}
+.in{max-width:1120px;margin:auto;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:center}
+.txt{display:grid;gap:18px;max-width:34em}
+.lead{font-size:20px;font-weight:600;line-height:1.5}
+.blue{background:var(--blue);color:#fff}.orange{background:var(--orange)}.teal{background:var(--teal)}
+header{position:absolute;inset:0 0 auto;padding:18px max(5vw,20px);color:#fff}
+header div{max-width:1120px;margin:auto;display:flex;justify-content:space-between;align-items:center}
+header b{font-size:22px;font-weight:800;letter-spacing:-.02em}
+header a{font-weight:700;padding:10px 0}
+.hero{padding-top:88px;padding-bottom:clamp(40px,5vw,64px)}
+.hero img{width:min(100%,540px);margin:auto}
+.soon{justify-self:start;padding:12px 20px;border-radius:16px;background:var(--yellow);color:var(--ink);font-weight:800}
+:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.orange :focus-visible,.teal :focus-visible{outline-color:var(--ink)}
+.shot{width:100%;border-radius:28px}
+.pair{display:grid;gap:20px}
+.pair .pal{width:min(78%,360px);margin:auto}
+ul{margin:0;padding:0;list-style:none}
+.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(24px,4vw,56px)}
+.facts li{display:grid;gap:6px;align-content:start}
+.wide{max-width:1120px;margin:auto;display:grid;gap:36px}
+footer{background:var(--ink);color:#fff;padding:0 max(5vw,20px) 40px}
+footer div{max-width:1120px;margin:auto;padding-top:24px;border-top:1px solid #ffffff40;display:flex;flex-wrap:wrap;gap:4px 28px;font-size:15px}
+footer a{padding:10px 0}
+@media(max-width:760px){
+ .in{grid-template-columns:minmax(0,1fr)}
+ .hero{padding-top:72px}.hero img{order:-1;width:min(74%,300px);margin-block:-14px -8px}
+ .hero .in{gap:14px}
+ .facts{grid-template-columns:minmax(0,1fr)}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
 </head>
 <body>
-<h1>DoABit</h1>
-<p>Do a bit. A free Android task helper that shrinks big tasks into small steps and shows you one thing at a time. Your tasks stay on your phone.</p>
-<p>Coming soon to Google Play.</p>
-<p><a href="/privacy/">Privacy Policy</a> · <a href="mailto:doabitapp@gmail.com">Contact</a></p>
+<header><div><b>DoABit</b><a href="mailto:doabitapp@gmail.com">Contact</a></div></header>
+
+<main>
+<section class="band blue hero"><div class="in">
+  <div class="txt">
+    <h1>Big tasks. Tiny bites.</h1>
+    <p class="lead">DoABit is a free Android app that breaks a big task into small steps and shows you one thing at a time.</p>
+    <p class="soon">Coming soon to Google Play</p>
+  </div>
+  <img src="/img/calm.webp" width="880" height="880" alt="A coral octopus taking a bite out of a yellow sticky note">
+</div></section>
+
+<section class="band orange"><div class="in">
+  <div class="pair"><img class="shot" src="/img/now.webp" width="960" height="258" alt="DoABit's What now button, with shortcuts for routines, a 15 minute timer, done today and rough day"><img class="pal" src="/img/working.webp" width="880" height="880" loading="lazy" alt=""></div>
+  <div class="txt">
+    <h2>Not sure where to start?</h2>
+    <p class="lead">Tap "What now?" and DoABit picks one task for you.</p>
+    <p>Having a rough day? There's a button for that too.</p>
+  </div>
+</div></section>
+
+<section class="band blue"><div class="in">
+  <div class="txt">
+    <h2>One scary task becomes a short list</h2>
+    <p class="lead">Each step is small enough to just do.</p>
+    <p>"Enroll for the course" turns into "Open the website", then "Find the enrollment page". Tick one, and move to the next.</p>
+  </div>
+  <img class="shot" src="/img/steps.webp" width="960" height="1074" loading="lazy" alt="A task about enrolling for a course, split into five small steps with checkboxes">
+</div></section>
+
+<section class="band teal"><div class="in">
+  <div class="pair"><img class="shot" src="/img/groups.webp" width="960" height="678" loading="lazy" alt="Tasks grouped under Work, Home and Personal"><img class="shot" src="/img/add.webp" width="960" height="364" loading="lazy" alt="A box to type or speak a new task, and a Sort my stuff button"></div>
+  <div class="txt">
+    <h2>Empty your head. Sort it later.</h2>
+    <p class="lead">Type it or say it, then tap "Sort my stuff" to turn the mess into tasks in simple groups.</p>
+    <img src="/img/cheerful.webp" style="width:min(70%,300px)" loading="lazy" alt="">
+  </div>
+</div></section>
+
+<section class="band orange"><div class="wide">
+  <h2>Good to know</h2>
+  <ul class="facts">
+    <li><h3>Your tasks stay on your phone</h3><p>There's no account and no sign-in. The AI runs on your phone, so your tasks aren't sent anywhere for it.</p></li>
+    <li><h3>It's free</h3><p>There's a small banner ad and no subscription.</p></li>
+    <li><h3>What you need</h3><p>You need an Android phone. The AI features need a one-time download of about 2.6 GB, so use Wi-Fi.</p></li>
+  </ul>
+</div></section>
+</main>
+
+<footer><div><a href="/privacy/">Privacy policy</a><a href="mailto:doabitapp@gmail.com">doabitapp@gmail.com</a></div></footer>
+
 </body>
 </html>

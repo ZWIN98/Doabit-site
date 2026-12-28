@@ -61,6 +61,9 @@ a.soon{border:2px solid var(--ink)}a.soon:hover{background:#ffdf7d}
 .ask i{padding:11px 16px;border:1px solid #6d6a73;border-radius:14px}
 .ask b{padding:14px;border-radius:24px;background:#8cd2e5;color:#0d2b33}
 .ask em{color:#8cd2e5}
+.how{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px clamp(24px,4vw,56px);counter-reset:n}
+.how li{display:grid;gap:8px;align-content:start;justify-items:start;counter-increment:n}
+.how li::before{content:counter(n);width:44px;height:44px;border-radius:14px;background:var(--yellow);color:var(--ink);display:grid;place-items:center;font-size:20px;font-weight:800}
 .sun{background:var(--yellow)}
 .big{font-size:clamp(26px,3.6vw,40px);line-height:1.2;font-weight:700;letter-spacing:-.015em;max-width:24em}
 .cols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px clamp(28px,5vw,72px);font-size:20px;line-height:1.55}
@@ -76,14 +79,14 @@ footer a{padding:10px 0}
  .in{grid-template-columns:minmax(0,1fr)}
  .hero{padding-top:72px}.hero img{order:-1;width:min(74%,300px);margin-block:-14px -8px}
  .hero .in{gap:14px}
- .facts{grid-template-columns:minmax(0,1fr)}
+ .facts,.how{grid-template-columns:minmax(0,1fr)}
 }
 @media(max-width:480px){.opt{display:none}.feats{grid-template-columns:minmax(0,1fr);gap:24px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
-<header><div><b>DoABit</b><nav><a href="#features">Features</a><a href="#faq" class="opt">Questions</a><a href="#feedback">Feedback</a></nav></div></header>
+<header><div><b>DoABit</b><nav><a href="#features">Features</a><a href="#tester">Test it</a><a href="#faq" class="opt">Questions</a><a href="#feedback">Feedback</a></nav></div></header>
 
 <main>
 <section class="band blue hero"><div class="in">
@@ -91,7 +94,8 @@ footer a{padding:10px 0}
     <h1>Big tasks. Tiny bites.</h1>
     <p class="lead">DoABit is a free Android app that breaks a big task into small steps and shows you one thing at a time.</p>
     <p class="lead">Your tasks stay on your phone. I don't collect them.</p>
-    <p class="soon">Coming soon to Google Play</p>
+    <a class="soon" href="#tester">Become a tester</a>
+    <p>Coming soon to Google Play</p>
   </div>
   <img src="/img/calm.webp" width="880" height="880" alt="A coral octopus taking a bite out of a yellow sticky note">
 </div></section>
@@ -100,7 +104,7 @@ footer a{padding:10px 0}
   <h2>I don't collect your tasks</h2>
   <p class="big">What you write in DoABit stays on your phone. I can't see it.</p>
   <ul class="feats">
-    <li><h3>No account</h3><p>There's nothing to sign up for, so I don't have your name, email or phone number.</p></li>
+    <li><h3>No account</h3><p>There's nothing to sign up for in the app, so I don't have your name, email or phone number.</p></li>
     <li><h3>No server</h3><p>Your tasks, notes and photos are saved on your phone. I never receive a copy.</p></li>
     <li><h3>AI on your phone</h3><p>The AI runs on your phone. Your tasks aren't sent anywhere for it.</p></li>
     <li><h3>Nothing sold</h3><p>I don't sell your data. This website has no trackers either.</p></li>
@@ -187,6 +191,19 @@ footer a{padding:10px 0}
   <p>Plans can change. New releases will be listed here.</p>
 </div></section>
 
+<section class="band ink" id="tester"><div class="wide">
+  <div class="txt">
+    <h2>Become a tester</h2>
+    <p class="lead">Try DoABit before everyone else. Google needs at least 12 testers for 14 days before I can launch it, so you'd really be helping.</p>
+  </div>
+  <ol class="how">
+    <li><h3>Join the group</h3><p>Use the same Gmail account you use for Google Play on your Android phone. Sign in, then tap "Join group".</p><a class="soon" href="https://groups.google.com/g/doabit" target="_blank" rel="noopener noreferrer">Join the tester group</a></li>
+    <li><h3>Install DoABit</h3><p>Open the <a href="https://play.google.com/apps/testing/com.doabit.app" target="_blank" rel="noopener noreferrer">install page</a> and tap to become a tester. It only works once Google approves the test, so if it doesn't open yet, try again in a few days.</p></li>
+    <li><h3>Keep it for 14 days</h3><p>Use it whenever it helps, and please don't leave the test or uninstall it before then.</p></li>
+  </ol>
+  <p class="fine">I can see the email address you join with, and I only use it for this test. Other testers can't see the member list, but a message you post in the group goes to everyone in it. You can leave at any time.</p>
+</div></section>
+
 <section class="band orange" id="faq"><div class="wide">
   <h2>Questions people ask</h2>
   <ul class="facts">
@@ -195,7 +212,7 @@ footer a{padding:10px 0}
     <li><h3>Will it work on my phone?</h3><p>It needs Android 7 or newer. An iPhone version isn't available.</p></li>
     <li><h3>Do I need the AI download?</h3><p>No. You can use DoABit without it. The AI features need a one-time download of about 2.6 GB, so use Wi-Fi.</p></li>
     <li><h3>Does it work without internet?</h3><p>Yes. You only need internet for the AI download and the ads. Voice typing may also need it on some phones.</p></li>
-    <li><h3>When can I get it?</h3><p>It's in a small closed test first. After that, it comes to Google Play.</p></li>
+    <li><h3>When can I get it?</h3><p>You can <a href="#tester">become a tester</a> now. After the test, it comes to Google Play for everyone.</p></li>
   </ul>
 </div></section>
 
